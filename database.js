@@ -1,5 +1,5 @@
 const mongoose=require("mongoose");
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://user@backenddb.3hhr3v4.mongodb.net/?appName=backendDB";
+const MONGODB_URI = process.env.MONGODB_URI 
 
 exports.connect = async() =>{
   try{
